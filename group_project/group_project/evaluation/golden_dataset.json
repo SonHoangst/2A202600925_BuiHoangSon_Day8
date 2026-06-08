@@ -1,0 +1,92 @@
+[
+  {
+    "question": "Hình phạt cho tội tàng trữ trái phép chất ma tuý theo Điều 249 Bộ luật Hình sự?",
+    "expected_answer": "Theo Điều 249 Bộ luật Hình sự 2015 (sửa đổi 2017), tội tàng trữ trái phép chất ma tuý bị phạt tù từ 1 đến 5 năm đối với trường hợp tàng trữ từ 1g đến dưới 5g heroin hoặc cocaine, hoặc chất ma tuý khác với khối lượng tương đương.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 249"
+  },
+  {
+    "question": "Luật Phòng chống ma tuý 2021 quy định những hình thức cai nghiện nào?",
+    "expected_answer": "Luật Phòng chống ma tuý 2021 quy định các hình thức cai nghiện: cai nghiện tự nguyện tại gia đình, cai nghiện tự nguyện tại cộng đồng, cai nghiện tự nguyện tại cơ sở cai nghiện, và cai nghiện bắt buộc tại cơ sở cai nghiện.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+  },
+  {
+    "question": "Danh mục các chất ma tuý thuộc nhóm I theo Nghị định 57/2022 gồm những chất nào?",
+    "expected_answer": "Danh mục I theo Nghị định 57/2022/NĐ-CP gồm các chất ma tuý tuyệt đối cấm sử dụng trong y học và đời sống xã hội, bao gồm heroin (diacetylmorphine), cocaine, methamphetamine, MDMA (ecstasy), cannabis (cần sa), và các chất tương tự.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP, Phụ lục I"
+  },
+  {
+    "question": "Nghị định 105/2021/NĐ-CP hướng dẫn chi tiết những nội dung gì?",
+    "expected_answer": "Nghị định 105/2021/NĐ-CP hướng dẫn chi tiết và biện pháp thi hành một số điều của Luật Phòng, chống ma tuý 2021, bao gồm quy định về quản lý người sử dụng trái phép chất ma tuý, cai nghiện ma tuý, quản lý sau cai nghiện, và các biện pháp phòng ngừa.",
+    "expected_context": "Nghị định 105/2021/NĐ-CP"
+  },
+  {
+    "question": "Tội vận chuyển trái phép chất ma tuý bị xử phạt như thế nào?",
+    "expected_answer": "Theo Điều 250 Bộ luật Hình sự 2015, tội vận chuyển trái phép chất ma tuý bị phạt tù từ 2 đến 7 năm ở khung hình phạt cơ bản. Trường hợp có tổ chức, vận chuyển với số lượng lớn, hoặc tái phạm có thể bị phạt tù đến 15 năm hoặc chung thân.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 250"
+  },
+  {
+    "question": "Quy trình xác định người nghiện ma tuý được quy định như thế nào?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021 và Nghị định 105/2021, việc xác định tình trạng nghiện ma tuý phải do cơ sở y tế có thẩm quyền thực hiện thông qua xét nghiệm sinh học và đánh giá lâm sàng, dựa trên tiêu chuẩn chẩn đoán do Bộ Y tế quy định.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Nghị định 105/2021"
+  },
+  {
+    "question": "Trách nhiệm của gia đình trong phòng chống ma tuý được quy định ra sao?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021, gia đình có trách nhiệm giáo dục thành viên về tác hại của ma tuý, quản lý chặt chẽ thành viên để không sử dụng trái phép chất ma tuý, kịp thời báo cho cơ quan có thẩm quyền khi phát hiện thành viên liên quan đến ma tuý.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Điều 6"
+  },
+  {
+    "question": "Tội mua bán trái phép chất ma tuý có khung hình phạt cao nhất là gì?",
+    "expected_answer": "Theo Điều 251 Bộ luật Hình sự 2015, tội mua bán trái phép chất ma tuý có khung hình phạt cao nhất là tử hình, áp dụng cho trường hợp mua bán heroin hoặc cocaine từ 100g trở lên, hoặc các chất ma tuý khác với số lượng rất lớn.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 251"
+  },
+  {
+    "question": "Chất ma tuý thuộc danh mục II có đặc điểm gì khác biệt so với danh mục I?",
+    "expected_answer": "Theo Nghị định 57/2022, chất ma tuý Danh mục II là các chất ma tuý được sử dụng hạn chế trong y học và nghiên cứu khoa học, bao gồm morphine, codeine, methadone, fentanyl. Khác với Danh mục I (cấm tuyệt đối), Danh mục II cho phép sử dụng có kiểm soát trong y tế.",
+    "expected_context": "Nghị định 57/2022/NĐ-CP, Phụ lục II"
+  },
+  {
+    "question": "Điều kiện để áp dụng biện pháp cai nghiện bắt buộc là gì?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021, cai nghiện bắt buộc được áp dụng cho người nghiện ma tuý từ đủ 18 tuổi trở lên đã bị áp dụng biện pháp giáo dục tại xã/phường mà vẫn còn nghiện, hoặc không đăng ký cai nghiện tự nguyện trong thời hạn quy định.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+  },
+  {
+    "question": "Pháp luật Việt Nam xử lý người sử dụng trái phép chất ma tuý như thế nào?",
+    "expected_answer": "Người sử dụng trái phép chất ma tuý hiện nay bị xử phạt hành chính và áp dụng các biện pháp cai nghiện/quản lý theo Luật Phòng chống ma túy 2021 và Nghị định 105/2021, hành vi tự bản thân sử dụng ma túy không bị xử lý hình sự trừ khi cấu thành các tội liên quan như tàng trữ hoặc tổ chức sử dụng.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Nghị định 105/2021"
+  },
+  {
+    "question": "Tội chiếm đoạt chất ma tuý được quy định trong điều luật nào?",
+    "expected_answer": "Tội chiếm đoạt chất ma tuý được quy định tại Điều 252 Bộ luật Hình sự 2015 (sửa đổi 2017), với khung hình phạt từ 1 đến 5 năm tù ở mức cơ bản, và có thể lên đến 20 năm tù hoặc tử hình trong trường hợp đặc biệt nghiêm trọng.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 252"
+  },
+  {
+    "question": "Luật Phòng chống ma tuý 2021 có hiệu lực từ ngày nào?",
+    "expected_answer": "Luật Phòng, chống ma tuý số 73/2021/QH15 được Quốc hội thông qua ngày 30/3/2021 và có hiệu lực thi hành từ ngày 01/01/2022, thay thế Luật Phòng, chống ma tuý năm 2000 (sửa đổi, bổ sung năm 2008).",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Điều 56"
+  },
+  {
+    "question": "Tội sản xuất trái phép chất ma tuý bị phạt như thế nào?",
+    "expected_answer": "Theo Điều 248 Bộ luật Hình sự 2015, tội sản xuất trái phép chất ma tuý bị phạt tù từ 2 đến 7 năm ở khung cơ bản. Trường hợp sản xuất với số lượng lớn, có tổ chức, hoặc tái phạm nguy hiểm có thể bị phạt tù đến 20 năm hoặc tử hình.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 248"
+  },
+  {
+    "question": "Quyền của người cai nghiện ma tuý tại cơ sở cai nghiện là gì?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021, người cai nghiện tại cơ sở có quyền được khám, điều trị bệnh; được học văn hóa, học nghề; được lao động, sinh hoạt, vui chơi giải trí; được thăm gặp thân nhân; và được hưởng các chế độ theo quy định.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Chương V"
+  },
+  {
+    "question": "Những nghệ sĩ Việt Nam nào đã bị bắt vì liên quan đến ma tuý gần đây?",
+    "expected_answer": "Một số nghệ sĩ Việt Nam bị bắt liên quan đến ma tuý bao gồm các trường hợp được báo chí đưa tin về việc sử dụng trái phép chất ma tuý, bị xử phạt hành chính hoặc truy tố hình sự tùy theo mức độ vi phạm.",
+    "expected_context": "Tin tức báo chí 2024"
+  },
+  {
+    "question": "Tội tổ chức sử dụng trái phép chất ma tuý bị phạt ra sao?",
+    "expected_answer": "Theo Điều 255 Bộ luật Hình sự 2015 (sửa đổi 2017), tội tổ chức sử dụng trái phép chất ma tuý bị phạt tù từ 07 năm đến 15 năm ở khung hình phạt cơ bản. Phạm tội đối với 02 người trở lên, phạm tội 02 lần trở lên hoặc đối với người từ đủ 13 tuổi đến dưới 18 tuổi thì bị phạt tù từ 15 năm đến 20 năm hoặc tù chung thân.",
+    "expected_context": "Bộ luật Hình sự 2015, Điều 255"
+  },
+  {
+    "question": "Chế độ quản lý sau cai nghiện ma tuý được quy định như thế nào?",
+    "expected_answer": "Theo Luật Phòng chống ma tuý 2021 và Nghị định 105/2021, người sau cai nghiện được quản lý tại nơi cư trú trong thời hạn nhất định, được hỗ trợ tái hòa nhập cộng đồng, học nghề, tìm việc làm, và tiếp tục được giám sát để phòng ngừa tái nghiện.",
+    "expected_context": "Luật Phòng chống ma tuý 2021, Chương VI"
+  }
+]
